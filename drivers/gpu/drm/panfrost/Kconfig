@@ -1,0 +1,7 @@
+config DRM_PANFROST
+	tristate "Panfrost DRM driver support"
+	depends on DRM
+	help
+	  Enable the Panfrost DRM driver for Mali GPUs.
+	  This driver option adds a build target for Panfrost support in the
+	  DRM subsystem.

@@ -1,0 +1,7 @@
+
+
+#define UTS_MACHINE "aarch64"
+#define UTS_VERSION "#0 SMP PREEMPT Sun May 17 21:48:28 UTC 2026"
+#define LINUX_COMPILE_BY "codespace"
+#define LINUX_COMPILE_HOST "codespaces-72ae32"
+#define LINUX_COMPILER "gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1), GNU ld (GNU Binutils for Ubuntu) 2.42"

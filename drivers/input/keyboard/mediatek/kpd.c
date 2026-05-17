@@ -359,8 +359,8 @@ static ssize_t kpdpwr_reset_store(struct device_driver *ddri,
 		return -EINVAL;
 	}
 
-	pr_err("kpdpwr_reset_store kpdpwr_status = %d\n", kpdpwr_status);
-	if(kpdpwr_status){
+	pr_err("kpdpwr_reset_store kpdpwr_status = %lu\n", (unsigned long)kpdpwr_status);
+	if (kpdpwr_status) {
 		pr_err("enable LPRST %d\n", CONFIG_KPD_PMIC_LPRST_TD);
 		pr_err("enable LPRST %d\n", PMIC_RG_PWRKEY_RST_EN);
 #ifdef CONFIG_TARGET_PROJECT_K7B
@@ -383,7 +383,7 @@ static ssize_t kpdpwr_reset_show(struct device_driver *ddri, char *buf)
 {
 	ssize_t res;
 
-	res = snprintf(buf, PAGE_SIZE, "%ld\n", kpdpwr_status);
+	res = snprintf(buf, PAGE_SIZE, "%lu\n", (unsigned long)kpdpwr_status);
 	return res;
 }
 

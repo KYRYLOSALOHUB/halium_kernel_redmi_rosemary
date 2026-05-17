@@ -577,6 +577,7 @@ asmlinkage __visible void __init start_kernel(void)
 	page_alloc_init();
 
 	pr_notice("Kernel command line: %s\n", boot_command_line);
+	pr_notice("Halium Rosemary boot log enabled; boot logo disabled\n");
 	/* parameters may set static keys */
 	jump_label_init();
 	parse_early_param();
